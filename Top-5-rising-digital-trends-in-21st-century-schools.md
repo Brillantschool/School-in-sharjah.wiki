@@ -1,13 +1,13 @@
-**# Top 5 rising digital trends in 21st century schools**
+# Top 5 rising digital trends in 21st century schools
 
 With the onset of advanced technology and digital mania around the world, it is needless to state that a segment of this digital exponential has infused in the school curricula too. The leader, the students and the educators are beginning to rethink all the facets of imparting knowledge to the students in a classroom. New innovative and ingenious ways of teaching are constantly on a rise and they offer culminating summative and alternative assessments. Although there are a chunk of challenges that may arise due to the advanced technology integration, nonetheless schools are holding onto to this future that is breaking new grounds in the life of students. Here we have put together few such digital innovations and transformational trends that has marginally enhanced the curriculum and has also taken the education system to a neoteric horizon. 
 
 	
-**## The use of Virtual reality**
+## The use of Virtual reality
 
 A growing interest in the AR (Augmented reality) and VR (Virtual reality) has helped students ‘experience’ academic portions in real time. Products such as Google Expeditions are aiming to create a classroom AR that is more appealing and attainable with a diverse range of study experiences that are easily available as phone apps.  These types of apps and techniques can keep students engaged and excited about the learning process for a longer period. Though it isn’t a cost effective methodology of teaching, hopefully we’ll be able to see these learning apps a lot more affordable in the years to come. 
 
-**## Imparting Digital Literacy**
+## Imparting Digital Literacy
 
 Digital media being an essential part of the current social trends, imparting knowledge about them to the burgeoning sect of future becomes imperative. Therefore, educators are considering the various aspects of digital literacy and are including them in the curriculum for students. Educators have adopted various approach of communicating the essence of this subject and are cognizant about the risks and myriad learning opportunities that technology integration and utilization in the classroom may provide. With these digital methods of teaching on a rise and classroom and schools permitting students to become engaged with content via digital literacy, some schools are adopting formal digital literacy curriculum and digital literacy plans.
 
